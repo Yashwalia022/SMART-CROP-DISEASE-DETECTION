@@ -65,3 +65,6 @@ GitHub: Yashwalia022
 ⸻
 
 ⭐ If you find this project interesting, consider giving it a star!
+## 📂 Project Notebook
+
+[View MobileNet Jupyter Notebook](Mobilenet.ipynb)
