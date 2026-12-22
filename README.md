@@ -67,4 +67,9 @@ GitHub: Yashwalia022
 ⭐ If you find this project interesting, consider giving it a star!
 ## 📂 Project Notebook
 
-[View MobileNet Jupyter Notebook](Mobilenet.ipynb)
+[View MobileNet Jupyter Notebook](Mobilenet.ipynb)\
+### Models Implemented
+
+- MobileNet – Deep Learning-based image classification.
+- Random Forest – Ensemble learning-based classification.
+- Support Vector Classifier (SVC) – Classification using Support Vector Machines.
